@@ -19,7 +19,7 @@
 
 ## 📥 Come scaricare e installare
 
-1. Vai nella sezione **[Releases](https://github.com)** qui a destra (oppure scarica l'ultima versione da [questa pagina](https://github.com)).
+1. Vai nella sezione **[Releases](https://github.com/simonetonni/cleanpc-releases/releases)** qui a destra (oppure scarica l'ultima versione da [questa pagina](https://github.com/simonetonni/cleanpc-releases/releases/tag/v1.0)).
 2. Scarica il file **`CleanPC-1.0.msi`**.
 3. Fai doppio clic sul file scaricato e segui la procedura guidata.
 4. Troverai l'icona di **CleanPC** direttamente sul tuo Desktop e nel menu Start.
