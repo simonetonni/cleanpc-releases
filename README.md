@@ -2,7 +2,7 @@
 
 **CleanPC** è un'applicazione gratuita per Windows 10 e Windows 11 pensata per chi vuole mantenere il computer veloce, ordinato e libero da programmi inutili, **senza dover conoscere termini tecnici e senza il rischio di cancellare file importanti**.
 
-🌐 **Sito ufficiale e presentazione:** [linkin.it/Projects/cleanpc](https://linkin.it)
+🌐 **Sito ufficiale e presentazione:** [linkin.it/Projects/cleanpc](https://linkin.it/Projects/cleanpc)
 
 ---
 
